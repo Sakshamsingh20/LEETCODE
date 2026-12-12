@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0739-daily-temperatures) |
 | [1301-number-of-paths-with-max-score](https://github.com/Sakshamsingh20/LEETCODE/tree/master/1301-number-of-paths-with-max-score) |
 | [1732-find-the-highest-altitude](https://github.com/Sakshamsingh20/LEETCODE/tree/master/1732-find-the-highest-altitude) |
 | [1833-maximum-ice-cream-bars](https://github.com/Sakshamsingh20/LEETCODE/tree/master/1833-maximum-ice-cream-bars) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -249,4 +251,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Sakshamsingh20/LEETCODE/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
